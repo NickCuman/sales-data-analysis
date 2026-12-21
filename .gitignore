@@ -1,0 +1,29 @@
+# Credenziali e configurazioni private
+.env
+.env.*
+!.env.example
+
+# PyCharm
+.idea/
+
+# File temporanei Python
+__pycache__/
+*.py[cod]
+
+# Ambienti virtuali locali
+.venv/
+venv/
+env/
+
+# File temporanei
+*.log
+.DS_Store
+Thumbs.db
+
+# File personali
+python/database_connection.txt
+python/read_geonames.txt
+
+# README PDF
+/README.pdf
+/README_EN.pdf
