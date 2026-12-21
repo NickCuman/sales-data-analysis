@@ -1,9 +1,9 @@
 # Sales Data Analysis & Business Intelligence
 Un progetto end-to-end di data analytics integrando Python, PostgreSQL, SQL e Power BI.
 
-🇮🇹 [![Italiano](https://img.shields.io/badge/Italiano-README-263238?style=plastic)](README.pdf)
+🇮🇹 [![Italiano](https://img.shields.io/badge/Italiano-README-263238?style=plastic)](README.md)
 
-🇬🇧[![English](https://img.shields.io/badge/English-README_EN-1565C0?style=plastic)](README_EN.pdf)
+🇬🇧[![English](https://img.shields.io/badge/English-README_EN-1565C0?style=plastic)](README_EN.md)
 
 
 ## 1. Overview Progettuale

@@ -1,9 +1,9 @@
 # Sales Data Analysis & Business Intelligence
 An end-to-end data analytics project integrating Python, PostgreSQL, SQL, and Power BI.
 
-🇮🇹 [![Italiano](https://img.shields.io/badge/Italiano-README-263238?style=plastic)](README..pdf)
+🇮🇹 [![Italiano](https://img.shields.io/badge/Italiano-README-263238?style=plastic)](README.md)
 
-🇬🇧[![English](https://img.shields.io/badge/English-README_EN-1565C0?style=plastic)](README_EN.pdf)
+🇬🇧[![English](https://img.shields.io/badge/English-README_EN-1565C0?style=plastic)](README_EN.md)
 
 ## 1. Project Overview
 This personal project aims to integrate Python, PostgreSQL, SQL, and Power BI into a single workflow, applying programming, database management, data analysis, and Business Intelligence skills in practice.
